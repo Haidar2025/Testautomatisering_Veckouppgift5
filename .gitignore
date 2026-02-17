@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# PDF and documentation files (assignment files)
+*.pdf
+*.docx
+*.doc
+
+# Extracted text files
+*_content.txt
+veckouppgift5_content.txt
+
+# Helper scripts (not part of solution)
+extract_pdf.py
+
+# Test files
+test_*.py
+*_test.py
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
